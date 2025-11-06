@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Capstone E-Commerce App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="#" class="logo">ShopSmart</a>
+      <button class="nav-toggle" aria-label="open navigation">&#9776;</button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h1>Welcome to ShopSmart</h1>
+      <p>Browse popular products and shop with ease!</p>
+    </section>
+    <section id="products">
+      <h2>Product Catalogue</h2>
+      <input type="text" id="search" placeholder="Search products...">
+      <div id="product-list"></div>
+    </section>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form" autocomplete="off">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopSmart. All rights reserved.</p>
+  </footer>
+  <script src="script.min.js" defer></script>
+</body>
+</html>
